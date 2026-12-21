@@ -1,4 +1,4 @@
-# diyslimevr-pcb-mint-
+# diyslimevr-pcb-minté -
 a one to one supermini replacement design 
 
 USER DISCLAIMER 
