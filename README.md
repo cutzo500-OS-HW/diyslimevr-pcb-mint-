@@ -25,3 +25,8 @@ liability/proto testing for your self; i can only answer so much for a pcb that'
 
 
  distribution i really dont care what you do sell to anyone i dont plan on selling these  
+
+
+ STACKUP INFO AND THICKNESS 
+ 1mm thickness.
+ stackup JLC04101H-7628(Standard/Finished thickness1.02mm±10
